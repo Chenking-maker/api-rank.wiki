@@ -1,52 +1,21 @@
-# AI API中转站排行榜 · 官方文档
+# API Rank · AI API 中转站选用指南
 
-> 2026年最全面的 AI 大模型 API 中转站评测与排行：161+ 平台收录、7 维度评分、快速选站器、随机盲选、邀请优惠链接，完全开源免费。
+**[打开主站](https://api-rank-lake.vercel.app/)** · [GitHub Pages 镜像](https://chenking-maker.github.io/api-rank/) · [项目仓库](https://github.com/Chenking-maker/api-rank)
 
-## 快速入口
+AI API 中转站通过第三方网关提供 Claude、GPT、Gemini、DeepSeek 等模型的访问接口。用 API Rank 选站时，先确认目标模型和客户端能否接入，再比较同一任务的耗时、回答质量和实际扣费。
 
-| 入口 | 地址 | 说明 |
-|------|------|------|
-| 🇨🇳 国内访问 | https://chenking-maker.github.io/api-rank/ | GitHub Pages，国内直连 |
-| 🌍 国际访问 | https://api-rank-lake.vercel.app | Vercel，海外加速 |
-| 📰 相关新闻 | https://api-rank-lake.vercel.app/news.html | 27 篇深度文章 |
-| 🎨 绘图/视频专区 | https://api-rank-lake.vercel.app/creative-tools.html | 在线 AI 绘图与视频生成 |
-| 💾 GitHub 仓库 | https://github.com/Chenking-maker/api-rank | 完全开源，欢迎 Star |
+| 你想做什么 | 从哪里开始 |
+| --- | --- |
+| 找到符合预算的候选 | [快速选站](https://api-rank-lake.vercel.app/#finderModal)只匹配可识别邀请链接的站点。要扩大范围，请查[全部站点](https://api-rank-lake.vercel.app/all-stations.html) |
+| 验证速度和回答质量 | 按[[使用指南]]做 [API 测速](https://api-rank-lake.vercel.app/status.html)和[双路盲测](https://api-rank-lake.vercel.app/arena.html) |
+| 判断是否值得充值 | 看[[评分体系说明]]、[[常见问题-FAQ]]和[失效记录](https://api-rank-lake.vercel.app/dead-sites.html) |
+| 配置客户端或排查报错 | 按任务查[[文章索引]] |
+| 推荐新站 | 从[提交收录](https://api-rank-lake.vercel.app/submit.html)生成资料，按[[收录与提交]]创建公开 PR |
 
-## 什么是 AI API 中转站？
+通过推广链接注册，邀请方可能获得返佣或额度。用户是否有优惠取决于服务商活动。收录和评分不保证模型来源、价格或持续可用性。
 
-AI API 中转站（API Relay / API 聚合平台）是聚合多家 AI 大模型 API（Claude、GPT、Gemini、DeepSeek、Kimi、GLM 等）的代理服务平台，提供**统一接口、更低价格、国内直连**，帮助开发者和创作者大幅降低 AI 调用成本。
+## English quick start
 
-典型优势：
+[Open API Rank](https://api-rank-lake.vercel.app/) · [All providers](https://api-rank-lake.vercel.app/all-stations.html) · [API speed test](https://api-rank-lake.vercel.app/status.html) · [Blind comparison](https://api-rank-lake.vercel.app/arena.html)
 
-- **价格更低**：通常为官方价格的 3~8 折，部分平台订阅制最低约 0.43 折起
-- **国内直连**：无需海外网络环境，支付宝/微信即可充值
-- **一个 Key 调所有模型**：OpenAI 兼容接口，一套代码切换 Claude/GPT/Gemini/国产模型
-- **按量付费**：用多少付多少，适合个人开发者与小团队
-
-## 本站能帮你做什么
-
-| 功能 | 说明 |
-|------|------|
-| 🏅 综合评分排行 | 7 大维度（延迟/价格/稳定性/模型真实性/响应速度/免费额度/口碑），评分保留 2 位小数 |
-| 🎯 快速选站器 | 填写需求（模型、预算、场景），智能推荐最合适的 5 个平台，免费无限次 |
-| 🎁 随机盲选 | 选择困难症福音，一键随机抽一个优质平台 |
-| 🔍 智能筛选 | 按模型类型、价格、用途筛选 161+ 平台 |
-| 💰 邀请优惠 | 整理各平台邀请注册链接，注册享额外赠送额度 |
-| ⚠️ 失效站点预警 | 手动核实后标记失效平台，避免踩坑 |
-| 📰 深度文章 | 27 篇避坑指南、实测对比、价格分析、接入教程 |
-
-## Wiki 导航
-
-- [[使用指南]] — 快速选站器 / 筛选 / 盲选怎么用
-- [[常见问题 FAQ|常见问题-FAQ]] — 中转站安全吗？会跑路吗？怎么充值？
-- [[文章索引]] — 全部 27 篇深度文章分类索引
-- [[评分体系说明]] — 7 大维度评分如何计算
-- [[收录与提交]] — 如何提交新平台 / 报告失效平台
-
-## 热门关键词
-
-`AI API中转站` `Claude API国内` `GPT API便宜` `Gemini API中转` `DeepSeek API` `大模型API代理` `OpenAI兼容接口` `API聚合平台` `便宜的Claude API` `AI编程成本优化` `API2D替代品` `OneAPI` `NewAPI` `AIHubMix` `硅基流动`
-
----
-
-> 📌 最近频发中转站更换域名（多数并非跑路），本站持续更新各站最新可用网址，建议收藏本站（Ctrl+D）。
+The quick finder only includes recognized referral links. Referrers may earn credit or commission. Use a limited key and non-sensitive prompts. Both providers may charge for a blind comparison. To suggest a listing, [prepare a submission](https://api-rank-lake.vercel.app/submit.html) and open a public pull request against `master`.

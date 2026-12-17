@@ -1,42 +1,32 @@
 # 常见问题 FAQ
 
-## 什么是 AI API 中转站？
+## 注册推广链接有什么影响？
 
-AI API 中转站是聚合多家 AI 大模型 API（Claude、GPT、Gemini、DeepSeek 等）的代理服务平台，提供统一接口、更低价格和国内直连访问，帮助开发者降低 AI 调用成本。详见[什么是API中转站](https://api-rank-lake.vercel.app/news/what-is-api-relay.html)。
+[快速选站](https://api-rank-lake.vercel.app/#finderModal)只匹配能识别邀请链接的站点。通过这类链接注册，邀请方可能获得返佣或额度。用户奖励、领取条件和有效期取决于平台活动。想自行注册，可在[全部站点](https://api-rank-lake.vercel.app/all-stations.html)查找服务商，核实官网域名后直接访问。
 
-## 中转站和官方 API 有什么区别？
+## 中转站与官方 API 有什么区别？
 
-主要差异在价格、稳定性、合规性三方面。价格通常为官价 3~8 折；稳定性取决于平台运营水平；合规性上官方 API 更适合企业正式商用。详细对比见[API中转站和官方API有什么区别](https://api-rank-lake.vercel.app/news/api-relay-vs-official.html)。
+中转站会经手请求，可能统一多家模型的接口和结算。使用前核实数据存储地点、日志保留期限、服务条款及支持渠道。涉及客户数据时，先确认组织是否允许使用第三方网关。参见[中转站与官方 API 对比](https://api-rank-lake.vercel.app/news/api-relay-vs-official.html)。
 
-## 中转站安全吗？会不会跑路？
+## 免费额度或高分能保证安全吗？
 
-选择运营时间长、口碑好的大平台风险较低。建议：①小额充值，用完再充；②关注[中转站跑路前的5个危险信号](https://api-rank-lake.vercel.app/news/relay-exit-signals.html)；③收藏本站，平台换域名会及时更新。
+不能。免费额度可能限定模型、并发或有效期。先读[[评分体系说明]]，核对分组倍率和退款政策，小额试用并保存充值及扣费记录。若怀疑密钥泄露，立即在服务商后台撤销并检查用量。
 
-## 免费的中转站靠谱吗？
+## 为什么官网能打开，测速却失败？
 
-完全免费的平台往往通过出售用户数据、限速或植入广告盈利，甚至可能记录你的 API 请求内容。详见[免费API中转站靠谱吗](https://api-rank-lake.vercel.app/news/free-api-relay-risks.html)。建议选择有免费额度但主营付费的平台。
+官网和模型接口可能使用不同域名。OpenAI 兼容也不保证所有参数和工具都受支持。按[[使用指南]]检查 Base URL 和模型 ID，再按现象排查。
 
-## 如何选择最适合的平台？
+| 现象 | 优先检查 |
+| --- | --- |
+| 浏览器请求失败 | 服务商是否允许浏览器跨域请求（CORS） |
+| `401` | 密钥是否有效、是否属于当前服务商 |
+| `404` | 是否重复拼接 `/chat/completions`、模型 ID 是否正确 |
+| `429` | 余额、速率限制和并发上限 |
 
-用本站「🎯 快速选站」功能，填写需求自动推荐 5 个平台；或参考[2026年最佳API中转站推荐](https://api-rank-lake.vercel.app/news/best-api-relay-2026.html)。
+## 盲测能鉴定模型来源吗？
 
-## 评分是怎么算的？
+盲测只比较同一问题下的两份匿名回答。提示词、采样参数和服务负载都可能影响结果。单轮投票不会改变站点评分。
 
-7 大维度加权：延迟 20%、价格 20%、稳定性 20%、模型真实性 15%、响应速度 10%、免费额度 10%、用户口碑 5%。评分保留 2 位小数。详见[[评分体系说明]]。
+## 站点失效或信息有误怎么办？
 
-## 失效站点会自动标记吗？
-
-不会。已取消自动化检测，改为人工核实后手动标记，避免网络波动误判。
-
-## 如何提交新平台 / 报告失效平台？
-
-- 提交新平台：在 [GitHub Issues](https://github.com/Chenking-maker/api-rank/issues) 按格式提交，或见[[收录与提交]]
-- 报告失效：Issue 标题格式 `[失效报告] 站点名称 - 域名`
-
-## 什么是 OpenAI 兼容接口？
-
-指接口格式与 OpenAI 官方 API 完全一致（/v1/chat/completions），可无缝替换 base_url 使用任何模型的接口标准。详见[什么是OpenAI兼容接口](https://api-rank-lake.vercel.app/news/openai-compatible-api.html)。
-
-## 充值和退款要注意什么？
-
-优先小额充值测试；保存充值记录；了解平台退款政策；大额充值前先确认平台运营时长和口碑。详见[中转站充值与退款注意事项](https://api-rank-lake.vercel.app/news/relay-recharge-refund.html)。
+先查[失效记录](https://api-rank-lake.vercel.app/dead-sites.html)和官网公告。人工维护可能滞后，单次超时也可能是网络波动。纠错可提 [Issue](https://github.com/Chenking-maker/api-rank/issues)，新站收录请按[[收录与提交]]创建公开 PR。
