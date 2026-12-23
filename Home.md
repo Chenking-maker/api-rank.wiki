@@ -1,8 +1,19 @@
-# API Rank · AI API 中转站选用指南
+# AI API 中转站排行榜 · GPT / Claude / Gemini API 推荐
 
-**[打开主站](https://api-rank-lake.vercel.app/)** · [GitHub Pages 镜像](https://chenking-maker.github.io/api-rank/) · [项目仓库](https://github.com/Chenking-maker/api-rank)
+**[打开 API Rank 排行榜网站](https://api-rank-lake.vercel.app/)** · [GitHub Pages 镜像](https://chenking-maker.github.io/api-rank/) · [项目仓库](https://github.com/Chenking-maker/api-rank) · [全部站点](https://api-rank-lake.vercel.app/all-stations.html)
 
-AI API 中转站通过第三方网关提供 Claude、GPT、Gemini、DeepSeek 等模型的访问接口。用 API Rank 选站时，先确认目标模型和客户端能否接入，再比较同一任务的耗时、回答质量和实际扣费。
+API Rank 是 AI API 中转站排行榜、多模型 API 网关目录和价格对比网站，收录 GPT API 中转、Claude API 中转、Gemini API 中转、Codex API、Claude Code API、DeepSeek API 与 Grok API 服务。网站提供评分排序、模型分类、公开倍率、注册链接、测速工具和站点详情，方便开发者按模型、预算、客户端和使用场景筛选服务。
+
+## 为什么选择 API Rank
+
+- **网站化排行榜**：在[官网排行榜](https://api-rank-lake.vercel.app/)直接按评分、模型和价格筛选，查看站点详情，而不只是阅读一张静态表格。
+- **前 30 名快速入口**：仓库 README 展示当前综合评分前 30 名；第 30 名之后请前往[官网全部排行榜](https://api-rank-lake.vercel.app/all-stations.html)查看完整收录。
+- **多模型对比**：覆盖 GPT、Claude、Gemini、DeepSeek、Grok 及国产模型，支持按编程、绘图、视频、企业级等场景筛选。
+- **工具辅助验证**：可以使用[API 测速](https://api-rank-lake.vercel.app/status.html)、[模型竞技场](https://api-rank-lake.vercel.app/arena.html)和失效记录，结合自己的限额密钥验证接口与实际扣费。
+
+## AI API 中转站怎么选
+
+先确认模型 ID、接口协议、上下文长度和工具调用能力，再比较输入、输出、缓存单价及分组倍率。注册或充值前请查看服务商当前公告、适用地区、支付方式、退款规则和数据保留政策。榜单评分只用于初筛，收录不代表模型厂商背书，也不保证模型来源、价格或持续可用性。
 
 | 你想做什么 | 从哪里开始 |
 | --- | --- |
